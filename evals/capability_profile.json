@@ -1,0 +1,71 @@
+{
+  "model": "qwen3.5:4b",
+  "source": "dev split only; held-out cases excluded",
+  "categories": {
+    "add a CLI flag": {
+      "passed": 3,
+      "runs": 3,
+      "pass_rate": 1.0
+    },
+    "add function from spec": {
+      "passed": 0,
+      "runs": 3,
+      "pass_rate": 0.0
+    },
+    "add validation": {
+      "passed": 0,
+      "runs": 3,
+      "pass_rate": 0.0
+    },
+    "bug fix": {
+      "passed": 2,
+      "runs": 3,
+      "pass_rate": 0.6667
+    },
+    "configuration feature": {
+      "passed": 1,
+      "runs": 3,
+      "pass_rate": 0.3333
+    },
+    "data export": {
+      "passed": 1,
+      "runs": 3,
+      "pass_rate": 0.3333
+    },
+    "feature with edge cases": {
+      "passed": 2,
+      "runs": 3,
+      "pass_rate": 0.6667
+    },
+    "fix a failing test": {
+      "passed": 3,
+      "runs": 3,
+      "pass_rate": 1.0
+    },
+    "multi-file feature": {
+      "passed": 0,
+      "runs": 6,
+      "pass_rate": 0.0
+    },
+    "read-only question": {
+      "passed": 2,
+      "runs": 3,
+      "pass_rate": 0.6667
+    },
+    "rename across two files": {
+      "passed": 0,
+      "runs": 3,
+      "pass_rate": 0.0
+    },
+    "small refactor with unchanged behavior": {
+      "passed": 1,
+      "runs": 3,
+      "pass_rate": 0.3333
+    },
+    "write tests for existing code": {
+      "passed": 0,
+      "runs": 3,
+      "pass_rate": 0.0
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Update settings.py to load APP_PORT from the environment, defaulting to 8000, and reject values outside 1-65535 with ValueError.

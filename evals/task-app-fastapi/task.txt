@@ -1,0 +1,1 @@
+Make a FastAPI app that stores tasks in a local SQLite database with Pydantic validation: create, list, mark done, delete a task, plus pytest tests.

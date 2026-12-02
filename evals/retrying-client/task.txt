@@ -1,0 +1,1 @@
+Add retry_request in client.py with a configurable maximum attempt count and injected sleep function. Retry only on TimeoutError, then return the successful result or re-raise after the limit.

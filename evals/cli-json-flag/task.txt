@@ -1,0 +1,1 @@
+Add a --json flag to cli.py so the existing greeting command can emit JSON with a message field. Keep the plain text output as the default.

@@ -1,0 +1,7 @@
+{
+  "planner_model": "qwen3.5:4b",
+  "executor_model": "qwen3.5:7b",
+  "verifier_model": "qwen3.5:4b",
+  "executor_thinking": "off",
+  "read_file_max_lines": 50
+}

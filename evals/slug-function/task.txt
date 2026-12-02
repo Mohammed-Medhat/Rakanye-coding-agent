@@ -1,0 +1,1 @@
+Add normalize_slug(text) to text_utils.py. It should lowercase text, replace runs of spaces with one hyphen, and trim leading/trailing whitespace and hyphens. Add a few examples in the module docstring.

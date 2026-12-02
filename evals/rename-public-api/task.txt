@@ -1,0 +1,1 @@
+Rename the public function old_total to calculate_total across billing.py and invoice.py. Preserve compatibility by keeping old_total as a deprecated alias.

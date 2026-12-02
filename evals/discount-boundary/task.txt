@@ -1,0 +1,1 @@
+Fix the boundary bug in pricing.py: apply_discount must reject percentages below 0 or above 100 and return the correct discounted price at 0 and 100. Keep the public function signature.

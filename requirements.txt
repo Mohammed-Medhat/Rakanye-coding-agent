@@ -1,0 +1,6 @@
+pydantic-ai-slim[openai]>=1.0
+PyYAML>=6.0
+tomli>=2.0; python_version < "3.11"
+textual>=1.0
+ 
+ 

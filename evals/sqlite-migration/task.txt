@@ -1,0 +1,1 @@
+Add a safe SQLite migration in storage.py that creates the notes table with id, title, and created_at columns, and make initialize_database idempotent.

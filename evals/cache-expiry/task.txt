@@ -1,0 +1,1 @@
+Implement an in-memory TTLCache in cache.py with set(key, value, ttl_seconds), get(key), and delete(key). Expired keys must return None. Allow injecting a clock for deterministic tests.

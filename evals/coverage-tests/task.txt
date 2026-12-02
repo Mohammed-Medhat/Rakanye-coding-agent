@@ -1,0 +1,1 @@
+Write unittest tests in tests/test_geometry.py for geometry.py covering rectangle_area with normal, zero, and negative dimensions. Preserve geometry.py.

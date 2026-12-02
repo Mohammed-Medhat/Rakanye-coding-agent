@@ -1,0 +1,1 @@
+Refactor the entire application: add input validation for calculator values, update the calculator CLI to reject invalid inputs, add unit tests for valid and invalid values, update README usage, and verify all tests pass.

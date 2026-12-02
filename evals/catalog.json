@@ -1,0 +1,168 @@
+[
+  {
+    "id": "calculator-benchmark",
+    "category": "multi-file feature",
+    "difficulty": "easy",
+    "split": "dev",
+    "request": "Refactor the entire application: add input validation for calculator values, update the calculator CLI to reject invalid inputs, add unit tests for valid and invalid values, update README usage, and verify all tests pass.",
+    "expected_answer": []
+  },
+  {
+    "id": "discount-boundary",
+    "category": "bug fix",
+    "difficulty": "easy",
+    "split": "dev",
+    "request": "Fix the boundary bug in pricing.py: apply_discount must reject percentages below 0 or above 100 and return the correct discounted price at 0 and 100. Keep the public function signature.",
+    "expected_answer": []
+  },
+  {
+    "id": "slug-function",
+    "category": "add function from spec",
+    "difficulty": "easy",
+    "split": "dev",
+    "request": "Add normalize_slug(text) to text_utils.py. It should lowercase text, replace runs of spaces with one hyphen, and trim leading/trailing whitespace and hyphens. Add a few examples in the module docstring.",
+    "expected_answer": []
+  },
+  {
+    "id": "username-validation",
+    "category": "add validation",
+    "difficulty": "easy",
+    "split": "dev",
+    "request": "Add validate_username(value) in users.py. Accept strings of 3-20 ASCII letters, digits, or underscores; reject all other values with ValueError.",
+    "expected_answer": []
+  },
+  {
+    "id": "coverage-tests",
+    "category": "write tests for existing code",
+    "difficulty": "easy",
+    "split": "dev",
+    "request": "Write unittest tests in tests/test_geometry.py for geometry.py covering rectangle_area with normal, zero, and negative dimensions. Preserve geometry.py.",
+    "expected_answer": []
+  },
+  {
+    "id": "repair-test",
+    "category": "fix a failing test",
+    "difficulty": "easy",
+    "split": "dev",
+    "request": "Fix the incorrect expectation in tests/test_greeting.py. greeting.py is correct; update only the test to match its specified output.",
+    "expected_answer": []
+  },
+  {
+    "id": "pure-refactor",
+    "category": "small refactor with unchanged behavior",
+    "difficulty": "easy",
+    "split": "dev",
+    "request": "Refactor repeated formatting logic in formatter.py into a private helper, preserving the exact public output of format_name. Keep its signature.",
+    "expected_answer": []
+  },
+  {
+    "id": "read-only-symbol",
+    "category": "read-only question",
+    "difficulty": "easy",
+    "split": "dev",
+    "request": "Without changing files, answer which file defines the public parse_config function and state the symbol name.",
+    "expected_answer": [
+      "config.py",
+      "parse_config"
+    ]
+  },
+  {
+    "id": "rename-public-api",
+    "category": "rename across two files",
+    "difficulty": "medium",
+    "split": "dev",
+    "request": "Rename the public function old_total to calculate_total across billing.py and invoice.py. Preserve compatibility by keeping old_total as a deprecated alias.",
+    "expected_answer": []
+  },
+  {
+    "id": "cli-json-flag",
+    "category": "add a CLI flag",
+    "difficulty": "medium",
+    "split": "dev",
+    "request": "Add a --json flag to cli.py so the existing greeting command can emit JSON with a message field. Keep the plain text output as the default.",
+    "expected_answer": []
+  },
+  {
+    "id": "inventory-search",
+    "category": "multi-file feature",
+    "difficulty": "medium",
+    "split": "dev",
+    "request": "Add case-insensitive product search to inventory.py and expose it through service.py. Search should match substrings in product names and return matching product dictionaries in original order.",
+    "expected_answer": []
+  },
+  {
+    "id": "settings-env",
+    "category": "configuration feature",
+    "difficulty": "medium",
+    "split": "dev",
+    "request": "Update settings.py to load APP_PORT from the environment, defaulting to 8000, and reject values outside 1-65535 with ValueError.",
+    "expected_answer": []
+  },
+  {
+    "id": "csv-export",
+    "category": "data export",
+    "difficulty": "medium",
+    "split": "dev",
+    "request": "Add export_csv(rows, destination) to reports.py. Write a header from the first row's keys and preserve row order; handle an empty list by writing an empty file.",
+    "expected_answer": []
+  },
+  {
+    "id": "cache-expiry",
+    "category": "feature with edge cases",
+    "difficulty": "medium",
+    "split": "dev",
+    "request": "Implement an in-memory TTLCache in cache.py with set(key, value, ttl_seconds), get(key), and delete(key). Expired keys must return None. Allow injecting a clock for deterministic tests.",
+    "expected_answer": []
+  },
+  {
+    "id": "task-app-fastapi",
+    "category": "API + database",
+    "difficulty": "hard",
+    "split": "held-out",
+    "request": "Make a FastAPI app that stores tasks in a local SQLite database with Pydantic validation: create, list, mark done, delete a task, plus pytest tests.",
+    "expected_answer": []
+  },
+  {
+    "id": "multi-file-audit-log",
+    "category": "multi-file feature",
+    "difficulty": "hard",
+    "split": "held-out",
+    "request": "Add an audit log for account transfers. Implement transfer validation in transfers.py and record successful transfers in audit.py; failed transfers must not be logged.",
+    "expected_answer": []
+  },
+  {
+    "id": "sqlite-migration",
+    "category": "database migration",
+    "difficulty": "hard",
+    "split": "held-out",
+    "request": "Add a safe SQLite migration in storage.py that creates the notes table with id, title, and created_at columns, and make initialize_database idempotent.",
+    "expected_answer": []
+  },
+  {
+    "id": "safe-file-index",
+    "category": "large multi-file feature",
+    "difficulty": "hard",
+    "split": "held-out",
+    "request": "Implement a file index in indexer.py and expose search in api.py. Index only .txt files under the supplied root, ignore nested symlink targets, and return matching relative paths sorted.",
+    "expected_answer": []
+  },
+  {
+    "id": "retrying-client",
+    "category": "resilience feature",
+    "difficulty": "medium",
+    "split": "held-out",
+    "request": "Add retry_request in client.py with a configurable maximum attempt count and injected sleep function. Retry only on TimeoutError, then return the successful result or re-raise after the limit.",
+    "expected_answer": []
+  },
+  {
+    "id": "markdown-link-audit",
+    "category": "read-only question",
+    "difficulty": "medium",
+    "split": "held-out",
+    "request": "Read the repository and answer which function in links.py normalizes relative Markdown link targets. Do not edit any files.",
+    "expected_answer": [
+      "links.py",
+      "normalize_target"
+    ]
+  }
+]

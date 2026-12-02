@@ -1,0 +1,1 @@
+Refactor repeated formatting logic in formatter.py into a private helper, preserving the exact public output of format_name. Keep its signature.

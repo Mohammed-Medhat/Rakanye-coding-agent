@@ -1,0 +1,1 @@
+Implement a file index in indexer.py and expose search in api.py. Index only .txt files under the supplied root, ignore nested symlink targets, and return matching relative paths sorted.

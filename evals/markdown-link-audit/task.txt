@@ -1,0 +1,1 @@
+Read the repository and answer which function in links.py normalizes relative Markdown link targets. Do not edit any files.

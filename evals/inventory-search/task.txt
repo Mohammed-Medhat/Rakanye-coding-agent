@@ -1,0 +1,1 @@
+Add case-insensitive product search to inventory.py and expose it through service.py. Search should match substrings in product names and return matching product dictionaries in original order.

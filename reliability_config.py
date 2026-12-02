@@ -1,0 +1,11 @@
+import os
+
+
+GATE_RETRIES = 2
+TEST_TAIL_LINES = 40
+MAX_BACKUPS = 50
+AUTO_APPLY = False
+OLLAMA_NUM_CTX = 16384
+READ_FILE_MAX_LINES = int(os.getenv("RAKANYE_READ_FILE_MAX_LINES", "50"))
+if READ_FILE_MAX_LINES < 1:
+    raise ValueError("RAKANYE_READ_FILE_MAX_LINES must be positive.")

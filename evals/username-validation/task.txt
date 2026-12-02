@@ -1,0 +1,1 @@
+Add validate_username(value) in users.py. Accept strings of 3-20 ASCII letters, digits, or underscores; reject all other values with ValueError.
